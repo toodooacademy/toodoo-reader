@@ -1,0 +1,30 @@
+{
+  "name": "toodoo Reader",
+  "short_name": "toodoo",
+  "description": "A phonics reading helper for kids in TK through grade 5. No ads, no accounts, and voice is never saved.",
+  "start_url": "/toodoo-reader/app/",
+  "scope": "/toodoo-reader/",
+  "display": "standalone",
+  "background_color": "#FFF8E6",
+  "theme_color": "#FFD23F",
+  "icons": [
+    {
+      "src": "/toodoo-reader/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/toodoo-reader/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/toodoo-reader/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

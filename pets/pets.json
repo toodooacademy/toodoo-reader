@@ -1,0 +1,177 @@
+{
+  "app": "toodoo Reader",
+  "note": "Mystery pets. Each child picks one of the mystery eggs; the pet hatches and grows at the child's reading milestones. Default names are suggestions; the child can rename.",
+  "stages": [
+    "egg",
+    "crack",
+    "stage1",
+    "stage2",
+    "stage3"
+  ],
+  "stageLabels": {
+    "egg": "Mystery egg",
+    "crack": "Cracking egg",
+    "stage1": "Baby",
+    "stage2": "Kid",
+    "stage3": "Grown"
+  },
+  "imageFormat": "512x512 transparent WebP",
+  "pets": [
+    {
+      "id": "flufflet",
+      "defaultName": "Flufflet",
+      "description": "A soft lavender bunny with round cheeks and tall ears that grows from a tiny fluff ball into a proud standing bunny.",
+      "eggColor": "Lavender with white dots and a cream band",
+      "images": {
+        "egg": "pets/flufflet/egg.webp",
+        "crack": "pets/flufflet/crack.webp",
+        "stage1": "pets/flufflet/stage1.webp",
+        "stage2": "pets/flufflet/stage2.webp",
+        "stage3": "pets/flufflet/stage3.webp"
+      }
+    },
+    {
+      "id": "puddle",
+      "defaultName": "Puddle",
+      "description": "A cheerful mint green frog with big eyes on top of its head, going from a chubby sitting baby to a happy grown frog.",
+      "eggColor": "Mint green with cream wavy stripes",
+      "images": {
+        "egg": "pets/puddle/egg.webp",
+        "crack": "pets/puddle/crack.webp",
+        "stage1": "pets/puddle/stage1.webp",
+        "stage2": "pets/puddle/stage2.webp",
+        "stage3": "pets/puddle/stage3.webp"
+      }
+    },
+    {
+      "id": "sunbean",
+      "defaultName": "Sunny",
+      "description": "A sweet butter yellow baby owl with little feather tufts that grows into a bright owl with open wings.",
+      "eggColor": "Butter yellow with pink hearts",
+      "images": {
+        "egg": "pets/sunbean/egg.webp",
+        "crack": "pets/sunbean/crack.webp",
+        "stage1": "pets/sunbean/stage1.webp",
+        "stage2": "pets/sunbean/stage2.webp",
+        "stage3": "pets/sunbean/stage3.webp"
+      }
+    },
+    {
+      "id": "ember",
+      "defaultName": "Ember",
+      "description": "A gentle peach dragon with tiny horns and small wings, friendly and never scary.",
+      "eggColor": "Peach with coral zig-zags and white dots",
+      "images": {
+        "egg": "pets/ember/egg.webp",
+        "crack": "pets/ember/crack.webp",
+        "stage1": "pets/ember/stage1.webp",
+        "stage2": "pets/ember/stage2.webp",
+        "stage3": "pets/ember/stage3.webp"
+      }
+    },
+    {
+      "id": "dewdrop",
+      "defaultName": "Dewdrop",
+      "description": "A cuddly sky blue seal pup with a pale belly and little flippers that grows into a standing young seal.",
+      "eggColor": "Sky blue with white stars and a pale yellow band",
+      "images": {
+        "egg": "pets/dewdrop/egg.webp",
+        "crack": "pets/dewdrop/crack.webp",
+        "stage1": "pets/dewdrop/stage1.webp",
+        "stage2": "pets/dewdrop/stage2.webp",
+        "stage3": "pets/dewdrop/stage3.webp"
+      }
+    },
+    {
+      "id": "mochi",
+      "defaultName": "Mochi",
+      "description": "A fluffy blush pink lamb with curly wool and floppy ears that grows from a tiny lamb into a happy young sheep.",
+      "eggColor": "Blush pink with lilac swirls and white dots",
+      "images": {
+        "egg": "pets/mochi/egg.webp",
+        "crack": "pets/mochi/crack.webp",
+        "stage1": "pets/mochi/stage1.webp",
+        "stage2": "pets/mochi/stage2.webp",
+        "stage3": "pets/mochi/stage3.webp"
+      }
+    },
+    {
+      "id": "trike",
+      "defaultName": "Trike",
+      "description": "A friendly soft teal baby triceratops with a rounded frill and tiny horns that grows from a sitting baby into a proud young triceratops standing on all four legs.",
+      "eggColor": "Soft teal with yellow lightning bolts and a pale yellow band",
+      "images": {
+        "egg": "pets/trike/egg.webp",
+        "crack": "pets/trike/crack.webp",
+        "stage1": "pets/trike/stage1.webp",
+        "stage2": "pets/trike/stage2.webp",
+        "stage3": "pets/trike/stage3.webp"
+      }
+    },
+    {
+      "id": "bolt",
+      "defaultName": "Bolt",
+      "description": "A cheerful little robot puppy in soft cobalt blue with floppy robot ears and a small antenna, waving as a kid and standing proud with hands on hips when grown.",
+      "eggColor": "Soft cobalt blue with a white honeycomb of hexagons",
+      "images": {
+        "egg": "pets/bolt/egg.webp",
+        "crack": "pets/bolt/crack.webp",
+        "stage1": "pets/bolt/stage1.webp",
+        "stage2": "pets/bolt/stage2.webp",
+        "stage3": "pets/bolt/stage3.webp"
+      }
+    },
+    {
+      "id": "finn",
+      "defaultName": "Finn",
+      "description": "A sweet little shark in soft slate gray with a white belly and a gentle smile, never showing teeth, that grows from a sitting baby to a proud standing shark.",
+      "eggColor": "Soft slate gray with white stripes",
+      "images": {
+        "egg": "pets/finn/egg.webp",
+        "crack": "pets/finn/crack.webp",
+        "stage1": "pets/finn/stage1.webp",
+        "stage2": "pets/finn/stage2.webp",
+        "stage3": "pets/finn/stage3.webp"
+      }
+    },
+    {
+      "id": "leo",
+      "defaultName": "Leo",
+      "description": "A cuddly lion cub in soft orange with a tiny tuft of mane that grows into a brave, kind young lion standing tall.",
+      "eggColor": "Soft orange with cream stars and a pale band",
+      "images": {
+        "egg": "pets/leo/egg.webp",
+        "crack": "pets/leo/crack.webp",
+        "stage1": "pets/leo/stage1.webp",
+        "stage2": "pets/leo/stage2.webp",
+        "stage3": "pets/leo/stage3.webp"
+      }
+    },
+    {
+      "id": "shelly",
+      "defaultName": "Shelly",
+      "description": "A happy lime green turtle in a little clear space helmet, ready for adventure, that grows from a sitting baby into a proud standing explorer.",
+      "eggColor": "Soft lime green with camo-style blobs and a pale band",
+      "images": {
+        "egg": "pets/shelly/egg.webp",
+        "crack": "pets/shelly/crack.webp",
+        "stage1": "pets/shelly/stage1.webp",
+        "stage2": "pets/shelly/stage2.webp",
+        "stage3": "pets/shelly/stage3.webp"
+      }
+    },
+    {
+      "id": "rocket",
+      "defaultName": "Rocket",
+      "description": "A cute baby griffin in soft red with an eagle beak and feathered wings that grows into a proud young griffin with wings spread wide.",
+      "eggColor": "Soft red with soft peach and cream flames and a pale band",
+      "images": {
+        "egg": "pets/rocket/egg.webp",
+        "crack": "pets/rocket/crack.webp",
+        "stage1": "pets/rocket/stage1.webp",
+        "stage2": "pets/rocket/stage2.webp",
+        "stage3": "pets/rocket/stage3.webp"
+      }
+    }
+  ]
+}

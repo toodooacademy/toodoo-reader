@@ -1,0 +1,67 @@
+{
+  "skills": {
+    "phonics": [
+      "Say each sound slowly, then slide a finger under the word and say it fast.",
+      "Hunt for this pattern on a cereal box or a sign during a walk."
+    ],
+    "phonological": [
+      "Play with the sounds out loud: clap the parts, then say the word.",
+      "Say two words and ask if they rhyme. Cheer any try."
+    ],
+    "high_frequency": [
+      "These heart words are friendly regulars. Read them on sticky notes around the room.",
+      "Point to the word in a favorite book and let {name} read just that one."
+    ],
+    "fluency": [
+      "Read one short page twice. The second time is for a smooth, easy voice.",
+      "Take turns: you read a sentence, then {name} reads the next."
+    ],
+    "vocabulary": [
+      "Pick one new word and use it at breakfast. Let {name} teach it back to you.",
+      "Draw a tiny picture of the word together and label it."
+    ],
+    "comprehension": [
+      "After a page, ask who was there, what happened, and how someone felt.",
+      "Let {name} retell the story to a stuffed animal."
+    ],
+    "review": [
+      "A review is a cozy lap. Revisit two or three words, then stop while it still feels fun.",
+      "Mix an easy word {name} knows with one newer word."
+    ],
+    "checkup": [
+      "Treat a check-up like a game, not a test. One try is enough.",
+      "Notice one thing that felt easy and say it out loud."
+    ]
+  },
+  "targets": [
+    { "match": "sh", "tip": "{name} is working on the sh sound. Try finding things that start with sh at dinner: {words}." },
+    { "match": "ch", "tip": "{name} is working on the ch sound. Look for ch at a meal: chair, cheese, chips." },
+    { "match": "th", "tip": "{name} is working on the th sound. Say 'this' and 'thumb' together, nice and slow." },
+    { "match": "wh", "tip": "{name} is working on the wh sound. Ask playful who, what, and where questions." },
+    { "match": "ck", "tip": "{name} is working on ck at the end of words. Try duck, sock, and back." },
+    { "match": "ng", "tip": "{name} is working on the ng sound. Sing a long 'ring' and notice the ending." },
+    { "match": "short a", "tip": "{name} is working on short a. Read cat, map, and hat, then find something in the room." },
+    { "match": "short e", "tip": "{name} is working on short e. Try bed, red, and pet with a smile." },
+    { "match": "short i", "tip": "{name} is working on short i. Say sit, pin, and mix, then blend them fast." },
+    { "match": "short o", "tip": "{name} is working on short o. Hop to words like hot, top, and mop." },
+    { "match": "short u", "tip": "{name} is working on short u. Try cup, sun, and bug." },
+    { "match": "silent e", "tip": "{name} is working on silent e. Compare cap and cape, then kit and kite." },
+    { "match": "ee", "tip": "{name} is working on ee as in see. Stretch the sound: tree, feet, seed." },
+    { "match": "ea", "tip": "{name} is working on ea. Read sea and bead, and listen for the long e." },
+    { "match": "ai", "tip": "{name} is working on ai as in rain. Try rain, wait, and mail." },
+    { "match": "ay", "tip": "{name} is working on ay. Play with day, play, and say." },
+    { "match": "oa", "tip": "{name} is working on oa as in boat. Say boat, soap, and road." },
+    { "match": "igh", "tip": "{name} is working on igh. Try light, night, and high." },
+    { "match": "ar", "tip": "{name} is working on ar. Look for car, star, and farm." },
+    { "match": "or", "tip": "{name} is working on or. Try for, corn, and sport." },
+    { "match": "er", "tip": "{name} is working on er. Say her, fern, and sister." },
+    { "match": "rhyme", "tip": "{name} is working on rhymes. Say a word and take turns finding a rhyme, even a silly one." },
+    { "match": "syllable", "tip": "{name} is working on syllables. Clap the parts of dinner words like pi-zza or ap-ple." },
+    { "match": "prefix", "tip": "{name} is working on prefixes. Add un- or re- to a word and talk about the new meaning." },
+    { "match": "suffix", "tip": "{name} is working on suffixes. Notice -ful, -less, or -ly in a book you already love." }
+  ],
+  "fallback": [
+    "Read the words {words} one more time together. Slow first, then the regular way.",
+    "A few cozy minutes count. Let {name} pick the page."
+  ]
+}
